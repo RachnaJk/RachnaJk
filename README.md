@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Rachna Jayakumar 👋
 
-<!--
-**RachnaJk/RachnaJk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | BCA Student | Exploring Python, Data Science & Artificial Intelligence
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing a Bachelor of Computer Applications (BCA) and working towards building a career in AI Engineering.
+
+I'm at the beginning of my technical journey, developing my programming fundamentals and exploring how technology, data and artificial intelligence can be used to solve real-world problems.
+
+### 🎓 Education
+- Bachelor of Computer Applications (BCA) — IGNOU
+
+### 💻 Internship Experience
+- Data Science & AI Internship — Intellipaat, in collaboration with IIT Madras.
+
+### 🌱 Currently Learning
+- Python Programming
+- Data Science Fundamentals
+- Machine Learning
+- Artificial Intelligence
+- Git and GitHub
+
+### 🎯 Career Goal
+My goal is to become an AI Engineer by building strong technical foundations, working on practical projects and continuously improving my problem-solving skills.
+
+### 📂 My Learning Journey
+This GitHub profile will document my progress through practice programs, learning notes and projects as I develop my technical skills.
+
+### 🤝 Connect With Me
+- GitHub: [@RachnaJk](https://github.com/RachnaJk)
+
+Thanks for visiting my profile!
